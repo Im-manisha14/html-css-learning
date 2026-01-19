@@ -1,0 +1,73 @@
+*{
+  
+  font-size: 18px;
+  font-family: 'Arial', sans-serif;
+  color: white;
+  box-sizing: border-box;
+  border-radius: 2px;
+  font-weight: 400;
+  margin-bottom: 15px;
+  margin-left: 50px;
+}
+.container{
+  background-color: #1a1a40; 
+  border-radius: 2px;
+  padding-left: 30px;
+  padding-top: 10px;
+  width: 500px;
+  height: 540px;
+  margin-left: 50px;
+  margin-top: 140px;
+  margin-bottom: 140px;
+  border: 1px solid black;
+}
+.chip{
+  width: fit-content;
+  background-color:  #1a1a40;
+  padding: 4px 6px;
+  font-size: 18px;
+  color: white;
+  margin-top: 45px;
+  margin-left: 90px;
+  margin-bottom: 45px;
+}
+.Email-input {
+    background-color: #1a1a40;
+    color: white;
+    margin-left: auto;
+    margin-left: 30px;
+ }
+
+.Password-input {
+    background-color: #1a1a40;
+    color: white;
+    margin-left: auto;
+    margin-left: 30px;
+}
+
+.inputbox {
+    border: none;
+    background-color: #1a1a40;
+    border-bottom: 2px solid white;
+    width: 80%;
+}
+.sign-in-button {
+    background-color:  rgb(94, 246, 190);
+    color: black;
+    border: none;
+    width: 50%;
+    height: 50px;
+    margin-top: 50px;
+    cursor: pointer;
+    border-radius: 50px;
+    margin-left: 110px;
+}
+.account{
+   width: fit-content;
+   background-color:  #1a1a40;
+   padding: 4px 10px;
+   font-size: 18px;
+   color: white;
+   margin-left: 125px;
+   margin-bottom: 10px;
+}
